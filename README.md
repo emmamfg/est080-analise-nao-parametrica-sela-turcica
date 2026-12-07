@@ -13,5 +13,3 @@ Relatório e análise estatística desenvolvida para a disciplina **EST080 — E
 - `Dentes.csv`: dados longitudinais da distância (em mm) por `SUJEITO`, `SEXO` e `IDADE`[cite: 11].
 - Relatório final em PDF: texto completo, tabelas, gráficos, conclusões, referências e apêndice com comandos e saídas em R[cite: 10, 11, 12, 19, 20].
 ```[cite: 10, 11, 12, 19, 20, 21]
-
-Queres que eu também extraia os comandos em R do relatório num ficheiro `analise.R` pronto para colocares no repositório?
